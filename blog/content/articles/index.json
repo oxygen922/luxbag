@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "id": "29uvwhh",
+      "slug": "29uvwhh",
+      "title": "· In Focus | FENDI Presents the 2027 Resort Holiday Collection: Roman Luxury Meets Contemporary Elegance ·",
+      "date": "2026-12-01",
+      "cover": "https://cdn.kynbag.com/images/29uvwhh/80c63a1f3d96c3e1.jpg",
+      "excerpt": "FENDI’s 2027 Resort Holiday Collection reimagines Roman luxury with modern silhouettes and archival bags in radiant finishes for festive celebrations.",
+      "tags": [
+        "FENDI"
+      ],
+      "source": "feature"
+    },
+    {
+      "id": "cxyg3mu",
+      "slug": "cxyg3mu",
+      "title": "· New Arrivals | BALENCIAGA Launches Limited-Edition Damien Hirst Handbag Collaboration: Celebrating 25 Years of the Le City Motorcycle Bag ·",
+      "date": "2026-11-30",
+      "cover": "https://cdn.kynbag.com/images/cxyg3mu/0486c8b3558bea2f.jpg",
+      "excerpt": "Balenciaga marks the Le City bag's 25th anniversary with a limited-edition Damien Hirst collaboration featuring his spots, butterflies, and spin paintings.",
+      "tags": [
+        "Balenciaga"
+      ],
+      "source": "feature"
+    },
+    {
       "id": "g7nt4xl",
       "slug": "g7nt4xl",
       "title": "· This Week's New Bags · BALENCIAGA's feather- and crystal-embellished Rodeo Mini, CELINE's chili-red Envelope clutch, and PRADA's Dalmatian-print foldable pouch",
