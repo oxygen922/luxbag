@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "id": "8anqjlo",
+      "slug": "8anqjlo",
+      "title": "· New Bags | Balenciaga Debuts Spring 27 Collection: Lambskin Rodeo Bag and Hourglass Avenue Shoulder Bag ·",
+      "date": "2026-12-29",
+      "cover": "https://cdn.kynbag.com/images/8anqjlo/7fb99c32334bbb5f.jpg",
+      "excerpt": "Balenciaga’s Spring 27 bags emphasize light, supple materials and clean lines, including the lambskin Rodeo and slouchy Hourglass Avenue.",
+      "tags": [
+        "Balenciaga"
+      ],
+      "source": "feature"
+    },
+    {
+      "id": "9h4qywh",
+      "slug": "9h4qywh",
+      "title": "· New Bags | FENDI Unveils 2027 Pre-Fall Collection: Roman Romanticism ·",
+      "date": "2026-12-28",
+      "cover": "https://cdn.kynbag.com/images/9h4qywh/ebe0576e09b4ca89.jpg",
+      "excerpt": "Fendi’s 2027 Pre-Fall collection, led by Maria Grazia Chiuri, blends Roman heritage, memory, and “Fragments” into a romantic mix of florals, animal textures, knitwear, leather, and silk.",
+      "tags": [
+        "FENDI"
+      ],
+      "source": "feature"
+    },
+    {
       "id": "sbvylhc",
       "slug": "sbvylhc",
       "title": "· This Week's New Bags · Miu Miu Leopard-Print Wander Calf Hair Bag, LV Waterproof-Raincover Keepall Extendable 35",
