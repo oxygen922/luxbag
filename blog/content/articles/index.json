@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "id": "755960r",
+      "slug": "755960r",
+      "title": "· New Bag | LOEWE Launches the 2027 Spring/Summer Puzzle Fold Vanity Bag: The Origami-Lantern Bag ·",
+      "date": "2026-12-31",
+      "cover": "https://cdn.kynbag.com/images/755960r/b2e03a423d164d77.jpg",
+      "excerpt": "Loewe’s new Puzzle Fold Vanity for Spring/Summer 2027 combines a compact vanity-case shape with origami-inspired geometric seams that fold flat for easy storage and travel.",
+      "tags": [
+        "LOEWE"
+      ],
+      "source": "feature"
+    },
+    {
+      "id": "9cbft9y",
+      "slug": "9cbft9y",
+      "title": "IN BAG | Bottega Veneta Debuts the \"Amleti Family\" Fine Jewelry Collection: Customizable Charms",
+      "date": "2026-12-30",
+      "cover": "https://cdn.kynbag.com/images/9cbft9y/a78f366057ce6d0c.jpg",
+      "excerpt": "Bottega Veneta launched its Amuleti Family jewelry collection, featuring silver chains with mix-and-match fruit, animal, or handbag charms for personalized lucky necklaces.",
+      "tags": [
+        "BOTTEGA VENETA"
+      ],
+      "source": "feature"
+    },
+    {
       "id": "8anqjlo",
       "slug": "8anqjlo",
       "title": "· New Bags | Balenciaga Debuts Spring 27 Collection: Lambskin Rodeo Bag and Hourglass Avenue Shoulder Bag ·",
